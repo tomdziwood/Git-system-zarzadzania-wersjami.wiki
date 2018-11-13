@@ -1,0 +1,1 @@
+Zdaje się, ze to będzie stópką mojej pierwszej strony.
